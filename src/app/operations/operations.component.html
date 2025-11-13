@@ -1,0 +1,12 @@
+<div class="operations">
+  <h2>Bank Operations</h2>
+  <p>Current Balance: <strong>₹{{ currentBalance }}</strong></p>
+
+  <input type="number" [(ngModel)]="amount" placeholder="Enter amount" />
+  <div class="btns">
+    <button (click)="deposit()">Deposit</button>
+    <button (click)="withdraw()">Withdraw</button>
+  </div>
+
+  <p class="msg">{{ message }}</p>
+</div>
