@@ -1,8 +1,11 @@
 <header>
-  <nav>
-    <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page">Login</a>
-    <a routerLink="/dashboard" routerLinkActive="active" ariaCurrentWhenActive="page">Dashboard</a>
-    <a routerLink="/operations" routerLinkActive="active" ariaCurrentWhenActive="page">Operations</a>
+  <nav class="nav">
+    <h2>{{ title }}</h2>
+    <div class="links">
+      <a routerLink="/" routerLinkActive="active" ariaCurrentWhenActive="page">Login</a>
+      <a routerLink="/dashboard" routerLinkActive="active" ariaCurrentWhenActive="page">Dashboard</a>
+      <a routerLink="/operations" routerLinkActive="active" ariaCurrentWhenActive="page">Operations</a>
+    </div>
   </nav>
 </header>
 
